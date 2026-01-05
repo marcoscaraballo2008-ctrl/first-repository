@@ -1,0 +1,1 @@
+print("el nombre de tu cerveza \nes \"" +  input("dime algo: ") + " " + (input("dime un animal: ")+ "\"\nfelicidades por el nombre de tu cerveza"))
